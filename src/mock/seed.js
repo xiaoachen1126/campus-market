@@ -1,12 +1,13 @@
 import { getCoverByCategory } from '@/constants/market'
+import { assetUrl } from '@/utils/asset'
 
 const SELLERS = {
-  1: { name: '林小满', avatar: '/avatars/avatar-1.svg' },
-  2: { name: '陈予安', avatar: '/avatars/avatar-2.svg' },
-  3: { name: '苏禾', avatar: '/avatars/avatar-3.svg' },
-  4: { name: '周景行', avatar: '/avatars/avatar-4.svg' },
-  5: { name: '许星河', avatar: '/avatars/avatar-1.svg' },
-  6: { name: '沈知夏', avatar: '/avatars/avatar-2.svg' }
+  1: { name: '林小满', avatar: assetUrl('/avatars/avatar-1.svg') },
+  2: { name: '陈予安', avatar: assetUrl('/avatars/avatar-2.svg') },
+  3: { name: '苏禾', avatar: assetUrl('/avatars/avatar-3.svg') },
+  4: { name: '周景行', avatar: assetUrl('/avatars/avatar-4.svg') },
+  5: { name: '许星河', avatar: assetUrl('/avatars/avatar-1.svg') },
+  6: { name: '沈知夏', avatar: assetUrl('/avatars/avatar-2.svg') }
 }
 
 export const DEMO_USERS = [
@@ -15,7 +16,7 @@ export const DEMO_USERS = [
     username: 'demo',
     password: '123456',
     nickname: '林小满',
-    avatar: '/avatars/avatar-1.svg',
+    avatar: assetUrl('/avatars/avatar-1.svg'),
     bio: '大二 · 计算机科学与技术，喜欢把闲置交给下一个需要的人。',
     role: 'user'
   },
@@ -24,7 +25,7 @@ export const DEMO_USERS = [
     username: 'teacher',
     password: '123456',
     nickname: '课程助教',
-    avatar: '/avatars/avatar-2.svg',
+    avatar: assetUrl('/avatars/avatar-2.svg'),
     bio: '《Vue 3 前端开发》课程测试账号。',
     role: 'admin'
   }

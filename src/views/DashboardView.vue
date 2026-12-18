@@ -9,6 +9,7 @@ import { useMarketStore } from '@/stores/market'
 import { useSettingsStore } from '@/stores/settings'
 import { useUserStore } from '@/stores/user'
 import { formatCurrency, formatMoney, formatMonthDay, getGreeting } from '@/utils/format'
+import { assetUrl } from '@/utils/asset'
 
 const router = useRouter()
 const marketStore = useMarketStore()
@@ -215,7 +216,7 @@ onBeforeUnmount(() => {
             <i></i>
           </div>
           <img
-            :src="featuredItem?.cover || '/covers/books.svg'"
+            :src="featuredItem?.cover || assetUrl('/covers/books.svg')"
             :alt="featuredItem?.title || '闲置好物'"
           />
           <div class="featured-card__meta">

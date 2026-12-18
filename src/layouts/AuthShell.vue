@@ -1,22 +1,23 @@
 <script setup>
 import BrandLogo from '@/components/BrandLogo.vue'
 import { formatCurrency } from '@/utils/format'
+import { assetUrl } from '@/utils/asset'
 
 const showcaseItems = [
   {
-    image: '/covers/books.svg',
+    image: assetUrl('/covers/books.svg'),
     title: '高等数学（第七版）',
     price: 18,
     className: 'auth-card--one'
   },
   {
-    image: '/covers/digital.svg',
+    image: assetUrl('/covers/digital.svg'),
     title: '降噪头戴耳机',
     price: 320,
     className: 'auth-card--two'
   },
   {
-    image: '/covers/daily.svg',
+    image: assetUrl('/covers/daily.svg'),
     title: '宿舍护眼台灯',
     price: 45,
     className: 'auth-card--three'
