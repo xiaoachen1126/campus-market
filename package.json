@@ -10,7 +10,7 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist -r https://github.com/xiaoachen1126/campus-market.git"
+    "deploy": "gh-pages -d dist -r https://github.com/xiaoachen1126/campus-market.git --nojekyll"
   },
   "dependencies": {
     "@element-plus/icons-vue": "^2.3.2",
